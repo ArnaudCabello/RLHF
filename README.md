@@ -2,7 +2,7 @@
  
 A walk-through implementation of the full RLHF pipeline applied to GPT-2 and the SST-2 sentiment dataset. Each notebook is a self-contained stage; together they reproduce the four steps from the original RLHF papers, plus a DPO variant for comparison.
  
-By the end of the pipeline, GPT-2 — which by default produces SST-2-style movie reviews that span the full sentiment range — is shifted into consistently producing positively-toned completions for prompts like `"the movie was"`, `"this film"`, `"the director"`, and `"the plot was"`.
+By the end of the pipeline, GPT-2 is shifted into consistently producing positively-toned completions for prompts like `"the movie was"`, `"this film"`, `"the director"`, and `"the plot was"`.
  
 ## What's in this repo
 
